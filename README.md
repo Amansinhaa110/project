@@ -10,3 +10,5 @@
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_115045875.png"width="80%">
 <h1>TAsk 23</h1>
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_115554521.png"width="80%">
+<h1>TAsk 24_1</h1>
+<img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_115922819.png"width="80%">
