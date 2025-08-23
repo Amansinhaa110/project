@@ -20,3 +20,5 @@
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_120836866.png"width="80%">
 <h1>TAsk 26</h1>
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_121053714.png"width="80%">
+<h1>mini project using react</h1>
+<img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_121245304.png"width="80%">
