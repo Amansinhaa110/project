@@ -6,3 +6,7 @@
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_112845597.png"width="80%">
 <h1>TAsk 22_2</h1>
 <img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_113304483.png"width="80%">
+<h1>TAsk 22_3</h1>
+<img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_115045875.png"width="80%">
+<h1>TAsk 23</h1>
+<img src ="https://github.com/Amansinhaa110/project/blob/master/image_2025-08-23_115554521.png"width="80%">
